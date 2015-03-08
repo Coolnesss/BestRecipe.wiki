@@ -1,3 +1,5 @@
+![logo](https://raw.githubusercontent.com/Coolnesss/BestRecipe/master/app/assets/images/bestrecipelogo.png)
+
 Welcome to the BestRecipe wiki!
 
 
