@@ -1,1 +1,1 @@
-Service for adding and viewing recipes
+BestRecipe is a service for adding, viewing and rating food recipes. BestRecipe is made as a course work for Department of Computer Science, University of Helsinki. ([See project instructions in finnish](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/projekti))
