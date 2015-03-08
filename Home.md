@@ -6,3 +6,4 @@ Welcome to the BestRecipe wiki!
 2. [Instructions](https://github.com/Coolnesss/BestRecipe/wiki/Instructions)
 3. [UML Model](https://github.com/Coolnesss/BestRecipe/wiki/Database-model-in-UML)
 4. [Testing with Rspec](https://github.com/Coolnesss/BestRecipe/wiki/Testing-with-Rspec)
+5. [Work time diary](https://github.com/Coolnesss/BestRecipe/wiki/Work-time-diary)
