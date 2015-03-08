@@ -1,1 +1,1 @@
-(How to add and rate things)
+BestRecipe allows registered users to add new recipies and ingredients, and to rate existing recipies. Start by clicking the sign up button on the top right. 
