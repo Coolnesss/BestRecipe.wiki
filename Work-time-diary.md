@@ -7,3 +7,13 @@ Su 08.03.2015, 6 hours, both devs via Skype.
 * Work on wiki
 * Tests
 * UI changes
+
+***
+
+Mon 09.03.2015, ? hours, Rajani:
+* Improved UI
+
+Mon 09.03.2015, ? hours, Kostet:
+*
+
+***
