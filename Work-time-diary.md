@@ -13,9 +13,9 @@ Sun 08.03.2015, 6 hours, both devs via Skype.
 Mon 09.03.2015, 2 hours, Rajani:
 * Improved UI
 
-***
-
-Tue 09.03.2015, ? hours, Kostet:
-
+Mon 09.03.2015, 0.5 hours, Kostet:
+* Documentation
 
 ***
+
+Tue 10.03.2015, 
