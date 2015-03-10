@@ -10,7 +10,7 @@ Su 08.03.2015, 6 hours, both devs via Skype.
 
 ***
 
-Mon 09.03.2015, ? hours, Rajani:
+Mon 09.03.2015, 2 hours, Rajani:
 * Improved UI
 
 Mon 09.03.2015, ? hours, Kostet:
