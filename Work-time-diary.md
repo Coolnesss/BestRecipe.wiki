@@ -18,6 +18,7 @@ Mon 09.03.2015, 0.5 hours, Kostet:
 
 ***
 
-Wed 11.03.2015, 1 hour, Kostet:
+Wed 11.03.2015, 2 hours, Kostet:
 * Modified singup and user pages
 * Gained access to heroku commands
+* Signin with GitHub
