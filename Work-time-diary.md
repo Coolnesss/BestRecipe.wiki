@@ -23,6 +23,7 @@ Wed 11.03.2015, 1,5 hours, Kostet:
 * Gained access to heroku commands
 * Signin with GitHub
 
-Wed 11.03.2015, __ hours, both devs:
-* Fixed javascript not working in Heroku
-* Tests
+Wed 11.03.2015, 2,5 hours, both devs:
+* Tried fixing javascript not working in Heroku
+* Lots of tests, coverage at the moment > 90%
+* Fixed password showing in plaintext while signing in
