@@ -18,12 +18,15 @@ Mon 09.03.2015, 0.5 hours, Kostet:
 
 ***
 
-Wed 11.03.2015, 1,5 hours, Kostet:
+Wed 11.03.2015, 2 hours, Kostet:
 * Modified singup and user pages
 * Gained access to heroku commands
 * Signin with GitHub
+* Bug fixes
 
-Wed 11.03.2015, 2,5 hours, both devs:
+Wed 11.03.2015, 3 hours, both devs:
 * Tried fixing javascript not working in Heroku
 * Lots of tests, coverage at the moment > 90%
 * Fixed password showing in plaintext while signing in
+
+***
