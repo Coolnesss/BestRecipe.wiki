@@ -31,12 +31,12 @@ Wed 11.03.2015, 3 hours, both devs:
 
 ***
 
-Sun 15.03.2015, ? hours, Rajani:
-* Things
+Sun 15.03.2015, 1 hour, Rajani:
+* Templates for JS search
 
 ***
 
-Mon 16.03.2015, ? hours, Rajani:
+Mon 16.03.2015, 3 hours, Rajani:
 * Work on AngularJS search function for ingredients
 
 Mon 16.03.2015, 1 hour, Kostet:
