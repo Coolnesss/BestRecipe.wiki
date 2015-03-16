@@ -30,3 +30,15 @@ Wed 11.03.2015, 3 hours, both devs:
 * Fixed password showing in plaintext while signing in
 
 ***
+
+Sun 15.03.2015, ? hours, Rajani:
+* Things
+
+***
+
+Mon 16.03.2015, ? hours, Rajani:
+* Work on AngularJS search function for ingredients
+
+Mon 16.03.2015, 1 hour, Kostet:
+* Created Trello board
+* Tests
