@@ -42,3 +42,8 @@ Mon 16.03.2015, 3 hours, Rajani:
 Mon 16.03.2015, 1 hour, Kostet:
 * Created Trello board
 * Tests
+
+***
+
+Tue 17.03.2015, 1 hour, Kostet:
+* Investigated navigation bar's JavaScript problem to no avail
