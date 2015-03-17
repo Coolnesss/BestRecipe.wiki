@@ -47,3 +47,6 @@ Mon 16.03.2015, 1 hour, Kostet:
 
 Tue 17.03.2015, 1 hour, Kostet:
 * Investigated navigation bar's JavaScript problem to no avail
+
+Tue 17.03.2015, 1 hour, Rajani:
+* Added admin feature
