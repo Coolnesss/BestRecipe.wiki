@@ -1,3 +1,3 @@
-[edit model (picture doesn't auto update)](http://yuml.me/diagram/plain/class/edit/%2F%2F Best Recipe model, [Ingredient|name:string;]*-1>[Recipe|name:string;instruction:text{bg:wheat}],[User|name:string;has recipes;]-creates>[Recipe],[Rating|rater:user;target:recipe;score:integer;comment:text],[User]-creates>[Rating],[Rating]-rates>[Recipe][test|test],[test]<>-orders*>[Order], [Order]++-0..*>[LineItem], [Order]-[note:Aggregate root{bg:wheat}])
+[edit model (picture doesn't auto update)](http://yuml.me/edit/fc5c9bc7)
 
-![model here](http://yuml.me/10c8d76a)
+![model here](http://yuml.me/fc5c9bc7)
