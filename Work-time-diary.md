@@ -50,3 +50,16 @@ Tue 17.03.2015, 1 hour, Kostet:
 
 Tue 17.03.2015, 1 hour, Rajani:
 * Added admin feature
+
+***
+
+Wed 18.03.2015, ? hours, Rajani:
+* Fixed line spacings in recipe descriptions
+* Ingredient listing on recipes
+
+***
+
+Sat 21.03.2015, 0,5 hours, Kostet:
+* Updated UML diagram
+
+***
