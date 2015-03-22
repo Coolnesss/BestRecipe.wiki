@@ -53,7 +53,7 @@ Tue 17.03.2015, 1 hour, Rajani:
 
 ***
 
-Wed 18.03.2015, ? hours, Rajani:
+Wed 18.03.2015, 2 hours, Rajani:
 * Fixed line spacings in recipe descriptions
 * Ingredient listing on recipes
 
@@ -63,5 +63,8 @@ Sat 21.03.2015, 4 hours, Kostet:
 * Updated UML diagram
 * UI improvements
 * Preparing signing in with Facebook
+
+Sat 21.03.2015, 1 hour, Rajani:
+* New domain
 
 ***
