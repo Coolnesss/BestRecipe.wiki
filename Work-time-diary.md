@@ -59,7 +59,9 @@ Wed 18.03.2015, ? hours, Rajani:
 
 ***
 
-Sat 21.03.2015, 0,5 hours, Kostet:
+Sat 21.03.2015, 4 hours, Kostet:
 * Updated UML diagram
+* UI improvements
+* Preparing signing in with Facebook
 
 ***
