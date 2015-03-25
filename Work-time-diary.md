@@ -13,7 +13,7 @@ Sun 08.03.2015, 6 hours, both devs via Skype.
 Mon 09.03.2015, 2 hours, Rajani:
 * Improved UI
 
-Mon 09.03.2015, 0.5 hours, Kostet:
+Mon 09.03.2015, 30 minutes, Kostet:
 * Documentation
 
 ***
@@ -62,9 +62,19 @@ Wed 18.03.2015, 2 hours, Rajani:
 Sat 21.03.2015, 4 hours, Kostet:
 * Updated UML diagram
 * UI improvements
+* Create Facebook app
 * Preparing signing in with Facebook
+* Facebook like & share buttons
 
 Sat 21.03.2015, 1 hour, Rajani:
 * New domain
+
+***
+
+Wed 25.03.2015, 10 minutes, Kostet:
+* Documentation
+
+Wed 25.03.2015, 2 hours, both devs:
+* Complete signing in with Facebook
 
 ***
