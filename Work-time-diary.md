@@ -74,7 +74,11 @@ Sat 21.03.2015, 1 hour, Rajani:
 Wed 25.03.2015, 10 minutes, Kostet:
 * Documentation
 
+WED 25.03.2015, 3 hours, Rajani:
+* UI work
+
 Wed 25.03.2015, 2 hours, both devs:
 * Complete signing in with Facebook
+
 
 ***
