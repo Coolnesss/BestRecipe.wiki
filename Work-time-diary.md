@@ -80,5 +80,11 @@ WED 25.03.2015, 3 hours, Rajani:
 Wed 25.03.2015, 2 hours, both devs:
 * Complete signing in with Facebook
 
+***
+
+Sat 28.03.2015, 3 hours, Kostet:
+* UI improvements
+* Edit & Destroy buttons only for admins (and recipe owner)
+* Listing recipes created by user on the user's page
 
 ***
