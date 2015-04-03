@@ -88,3 +88,6 @@ Sat 28.03.2015, 3 hours, Kostet:
 * Listing recipes created by user on the user's page
 
 ***
+Sat 2.04.2015, 3 hours, Rajani:
+* Fonts
+* Icons
