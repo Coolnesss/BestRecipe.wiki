@@ -91,3 +91,7 @@ Sat 28.03.2015, 3 hours, Kostet:
 Thu 2.04.2015, 3 hours, Rajani:
 * Fonts
 * Icons
+
+***
+Fri 3.04.2015, 2 hours, Rajani:
+* AngularJS for ingredient creation when creating recipe
