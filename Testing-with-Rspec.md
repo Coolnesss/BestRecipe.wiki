@@ -1,1 +1,1 @@
-What we are testing
+We're testing the models with Rspec. In addition, we're testing all controllers and views with Capybara. The only thing we're not testing is Omniauth login with Facebook / Github. This gives us a >90% test coverage.
