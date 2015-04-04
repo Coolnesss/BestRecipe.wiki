@@ -1,1 +1,1 @@
-BestRecipe allows registered users to add new recipies and ingredients, and to rate existing recipies. Start by clicking the sign up button on the top right. 
+BestRecipe allows registered users to add new recipes and ingredients, and to rate existing recipes. Start by clicking the sign up button on the top right. The page is really intuitive and we've been focusing on the UI a lot to make the site usable and beautiful.
