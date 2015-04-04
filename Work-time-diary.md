@@ -95,3 +95,7 @@ Thu 2.04.2015, 3 hours, Rajani:
 ***
 Fri 3.04.2015, 2 hours, Rajani:
 * AngularJS for ingredient creation when creating recipe
+
+***
+Sat 4.04.2015, 1 hour, Rajani:
+* Tests
